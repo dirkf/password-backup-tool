@@ -1,4 +1,2 @@
-
-*.komodoproject
-
-builds/password-exporter.xpi
+*.xpi
+*.exe
