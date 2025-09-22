@@ -504,7 +504,7 @@ var passwordExporterLoginMgr = {
                         }
 
                         var formattedLogins = this.getFormattedLogin(properties, loginInfo);
-                        for each (var login in formattedLogins) {
+                        for (var login in formattedLogins) {
                             logins.push(login);
                         }
                     }
@@ -592,7 +592,7 @@ var passwordExporterLoginMgr = {
                         }
 
                         var formattedLogins = this.getFormattedLogin(properties, loginInfo);
-                        for each (var login in formattedLogins) {
+                        for (var login in formattedLogins) {
                             logins.push(login);
                         }
                     }
@@ -700,7 +700,7 @@ var passwordExporterLoginMgr = {
 
             // Convert to 2E (remove httpRealm from hostname, convert protocol logins, etc)
             loginInfo = passwordExporterStorageLegacy._upgrade_entry_to_2E(loginInfo);
-            for each (var login in loginInfo) {
+            for (var login in loginInfo) {
                 if (login.httpRealm != null)
                     login.formSubmitURL = null;
             }
